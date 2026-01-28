@@ -1,7 +1,5 @@
 <!-- GitHub Profile README -->
 
-<h1 align="center">Transforming Data into Intelligent Solutions 🚀</h1>
-
 ### Hi there 👋, I'm [Nitin Rawat](https://NitinRwt.github.io)  
 <div align="right">
   <img src="https://komarev.com/ghpvc/?username=SauRavRwT&label=Visitors&color=64CCC5&style=flat" alt="visitor badge"/>
@@ -11,7 +9,7 @@
 
 ### 👨‍💻 About Me
 
-I'm a Machine Learning enthusiast currently building **AI-powered industrial meter reading systems**.  
+I'm a Machine Learning Engineer currently building **AI-powered industrial meter reading systems**.  
 My recent focus is on a **two-stage text extraction pipeline** for 7-segment digital displays using segmentation and classification models like **DPDNet** or **SevenSegNet**.  
 I’m passionate about deep learning, computer vision, and creating impactful AI solutions for real-world problems.
 
