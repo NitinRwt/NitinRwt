@@ -8,10 +8,10 @@
 <a href="https://github.com/NitinRwt?tab=followers">
   <img src="https://img.shields.io/github/followers/NitinRwt?label=Followers&style=flat&color=0891b2" alt="followers"/>
 </a>
-<a href="mailto:YOUR_EMAIL">
+<a href="mailto:nitinrawat2066@gmail.com">
   <img src="https://img.shields.io/badge/Email-EA4335?style=flat&logo=gmail&logoColor=white" alt="email"/>
 </a>
-<a href="https://www.linkedin.com/">
+<a href="https://www.linkedin.com/nitinrawat2066">
   <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="linkedin"/>
 </a>
 
@@ -26,8 +26,7 @@
 ## 🚀 About Me
 
 ```yaml
-role: Machine Learning Engineer — Computer Vision & AI
-focus: YOLO · OCR · CNNs · TensorFlow · PyTorch
+role: SWE-1 
 domain: Industrial Automation & Manufacturing AI
 exploring: LLMs · RAG · LangChain · LangGraph · AI Agents
 mission: Ship AI that works in production — not just in notebooks
@@ -200,22 +199,14 @@ API-driven sentiment classifier for social media text using modern NLP models.
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=NitinRwt&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" height="165"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=NitinRwt&layout=compact&theme=tokyonight&hide_border=true" height="165"/>
+<!-- <img src="https://github-readme-stats.vercel.app/api?username=NitinRwt&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" height="165"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=NitinRwt&layout=compact&theme=tokyonight&hide_border=true" height="165"/> -->
 
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=NitinRwt&theme=tokyonight&hide_border=true" width="48%"/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=NitinRwt&theme=tokyo-night&hide_border=true" width="97%"/>
-
 </div>
 
-<br/>
 
-## 🏆 Trophies
-
-<div align="center">
-<img src="https://github-profile-trophy.vercel.app/?username=NitinRwt&theme=tokyonight&no-frame=true&column=7&margin-w=8&margin-h=8"/>
-</div>
 
 <br/>
 
