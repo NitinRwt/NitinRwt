@@ -195,21 +195,6 @@ API-driven sentiment classifier for social media text using modern NLP models.
 
 <br/>
 
-## 📊 GitHub Stats
-
-<div align="center">
-
-<!-- <img src="https://github-readme-stats.vercel.app/api?username=NitinRwt&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" height="165"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=NitinRwt&layout=compact&theme=tokyonight&hide_border=true" height="165"/> -->
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=NitinRwt&theme=tokyonight&hide_border=true" width="48%"/>
-
-</div>
-
-
-
-<br/>
-
 ## 🎯 Currently Learning
 
 <div align="center">
