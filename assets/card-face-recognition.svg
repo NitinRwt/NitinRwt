@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="440" height="170" viewBox="0 0 440 170" role="img" aria-label="Face Recognition · Flutter — Face-recognition capabilities integrated into a Flutter application."><title>Face Recognition · Flutter — Face-recognition capabilities integrated into a Flutter application.</title><defs>
+  <linearGradient id="bgDc3" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#070b1a"/><stop offset=".55" stop-color="#120c2e"/><stop offset="1" stop-color="#05121f"/>
+  </linearGradient>
+  <linearGradient id="bgLc3" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#eef2ff"/><stop offset=".55" stop-color="#fdf4ff"/><stop offset="1" stop-color="#ecfeff"/>
+  </linearGradient>
+  <filter id="liqc3" x="-30%" y="-30%" width="160%" height="160%">
+    <feTurbulence type="fractalNoise" baseFrequency="0.008" numOctaves="2" seed="7" result="n">
+      <animate attributeName="baseFrequency" dur="18s" values="0.008;0.014;0.008" repeatCount="indefinite"/>
+    </feTurbulence>
+    <feDisplacementMap in="SourceGraphic" in2="n" scale="70" xChannelSelector="R" yChannelSelector="G"/>
+    <feGaussianBlur stdDeviation="24"/>
+  </filter>
+  <filter id="frostc3" x="-20%" y="-20%" width="140%" height="140%">
+    <feGaussianBlur stdDeviation="46"/>
+    <feColorMatrix type="saturate" values="1.6"/>
+  </filter>
+  <linearGradient id="rimc3" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#fff" stop-opacity=".75"/>
+    <stop offset=".35" stop-color="#fff" stop-opacity=".12"/>
+    <stop offset=".7" stop-color="#fff" stop-opacity=".05"/>
+    <stop offset="1" stop-color="#fff" stop-opacity=".45"/>
+  </linearGradient>
+  <linearGradient id="sheenc3" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#fff" stop-opacity="0"/>
+    <stop offset=".5" stop-color="#fff" stop-opacity=".22"/>
+    <stop offset="1" stop-color="#fff" stop-opacity="0"/>
+  </linearGradient>
+  <linearGradient id="specc3" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#fff" stop-opacity=".28"/>
+    <stop offset="1" stop-color="#fff" stop-opacity="0"/>
+  </linearGradient></defs>
+  <style>
+    .bg{fill:url(#bgDc3)} .t1{fill:#f8fafc} .t2{fill:#cbd5e1} .t3{fill:#b6c2d9}
+    .glass{fill:#0a0f24;fill-opacity:.38} .chip{fill:#ffffff;fill-opacity:.09} .blob{opacity:.85}
+    .chipt{fill:#e2e8f0}
+    @media (prefers-color-scheme: light){
+      .bg{fill:url(#bgLc3)} .t1{fill:#0f172a} .t2{fill:#334155} .t3{fill:#64748b}
+      .glass{fill:#ffffff;fill-opacity:.45} .chip{fill:#ffffff;fill-opacity:.6} .blob{opacity:.55}
+      .chipt{fill:#1e293b}
+    }
+    text{font-family:'Segoe UI', -apple-system, BlinkMacSystemFont, 'SF Pro Display', Inter, Helvetica, Arial, sans-serif}
+    .mono{font-family:'JetBrains Mono', 'Cascadia Code', Consolas, 'SF Mono', Menlo, monospace}
+    @keyframes bob{0%,100%{transform:translate(0,0)}50%{transform:translate(3px,-3px)}} .arr{animation:bob 2.4s ease-in-out infinite}
+  </style>
+  <rect width="440" height="170" rx="24" class="bg"/>
+  <clipPath id="oc3"><rect width="440" height="170" rx="24"/></clipPath>
+  <g clip-path="url(#oc3)"><g filter="url(#liqc3)"><g id="blobsc3"><circle cx="79" cy="59" r="57" fill="#f59e0b" class="blob"><animate attributeName="cx" dur="13s" repeatCount="indefinite" values="79;132;48;79" calcMode="spline" keySplines=".45 0 .55 1;.45 0 .55 1;.45 0 .55 1"/><animate attributeName="cy" dur="15s" repeatCount="indefinite" values="59;29;90;59" calcMode="spline" keySplines=".45 0 .55 1;.45 0 .55 1;.45 0 .55 1"/><animate attributeName="r" dur="11s" repeatCount="indefinite" values="57;67;51;57"/></circle><circle cx="242" cy="119" r="46" fill="#f472b6" class="blob"><animate attributeName="cx" dur="16s" repeatCount="indefinite" values="242;295;210;242" calcMode="spline" keySplines=".45 0 .55 1;.45 0 .55 1;.45 0 .55 1"/><animate attributeName="cy" dur="18s" repeatCount="indefinite" values="119;88;150;119" calcMode="spline" keySplines=".45 0 .55 1;.45 0 .55 1;.45 0 .55 1"/><animate attributeName="r" dur="14s" repeatCount="indefinite" values="46;55;42;46"/></circle><circle cx="361" cy="51" r="57" fill="#f59e0b" class="blob"><animate attributeName="cx" dur="19s" repeatCount="indefinite" values="361;414;329;361" calcMode="spline" keySplines=".45 0 .55 1;.45 0 .55 1;.45 0 .55 1"/><animate attributeName="cy" dur="21s" repeatCount="indefinite" values="51;20;82;51" calcMode="spline" keySplines=".45 0 .55 1;.45 0 .55 1;.45 0 .55 1"/><animate attributeName="r" dur="17s" repeatCount="indefinite" values="57;67;51;57"/></circle><circle cx="176" cy="26" r="46" fill="#f472b6" class="blob"><animate attributeName="cx" dur="22s" repeatCount="indefinite" values="176;229;144;176" calcMode="spline" keySplines=".45 0 .55 1;.45 0 .55 1;.45 0 .55 1"/><animate attributeName="cy" dur="24s" repeatCount="indefinite" values="26;-5;56;26" calcMode="spline" keySplines=".45 0 .55 1;.45 0 .55 1;.45 0 .55 1"/><animate attributeName="r" dur="20s" repeatCount="indefinite" values="46;55;42;46"/></circle></g></g></g>
+  
+  <clipPath id="pcc3"><rect x="10" y="10" width="420" height="150" rx="18"/></clipPath>
+  <g clip-path="url(#pcc3)">
+    <use href="#blobsc3" filter="url(#frostc3)" opacity=".9"/>
+    <rect x="10" y="10" width="420" height="150" class="glass"/>
+    <rect x="10" y="10" width="420" height="68" fill="url(#specc3)"/>
+    <rect x="-242" y="10" width="147" height="150" fill="url(#sheenc3)" transform="skewX(-18)">
+      <animate attributeName="x" dur="9s" repeatCount="indefinite" values="-242;598;598" keyTimes="0;.45;1"/>
+    </rect>
+  </g>
+  <rect x="10.75" y="10.75" width="418.5" height="148.5" rx="18" fill="none" stroke="url(#rimc3)" stroke-width="1.5"/>
+  <text x="30" y="56" font-size="21" font-weight="700" class="t1">Face Recognition · Flutter</text>
+  <g class="arr"><text x="406" y="54" text-anchor="end" font-size="20" class="t3">↗</text></g>
+  <text x="30" y="94" font-size="14.5" class="t2">Face-recognition capabilities integrated into</text><text x="30" y="116" font-size="14.5" class="t2">a Flutter application.</text>
+  <circle cx="36" cy="140" r="6" fill="#00B4AB"/>
+  <text x="50" y="145" font-size="13.5" font-weight="600" class="t2">Dart</text>
+  <rect x="338" y="126" width="72" height="26" rx="13" class="chip"/>
+  <text x="374" y="144" text-anchor="middle" font-size="12.5" class="chipt mono">vision</text></svg>

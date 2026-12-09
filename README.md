@@ -1,221 +1,123 @@
-<div align="center">
+<!-- ═══════════════════════════  HERO  ═══════════════════════════ -->
+<p align="center">
+  <a href="https://github.com/nitinrawatisMLeng">
+    <img src="./assets/hero.svg" width="100%" alt="Nitin Rawat — Software Engineer · Industrial Automation · Full-Stack · AI / Computer Vision" />
+  </a>
+</p>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:0891b2&height=220&section=header&text=Nitin%20Rawat&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=ML%20Engineer%20%7C%20Computer%20Vision%20%7C%20AI%20Systems%20%7C%20Python&descAlignY=58&descAlign=50" width="100%"/>
+<p align="center">
+  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=2800&pause=900&color=A78BFA&center=true&vCenter=true&width=720&lines=I+build+practical+software+for+real-world+factories.;Desktop+%E2%80%A2+Web+%E2%80%A2+Mobile+%E2%80%A2+Backend+%E2%80%A2+PLC+%E2%80%A2+Machine+Vision;Reliable+systems+from+the+shop+floor+to+the+cloud." alt="Typing intro" /></a>
+</p>
 
-<a href="https://github.com/NitinRwt">
-  <img src="https://komarev.com/ghpvc/?username=NitinRwt&label=Profile%20Views&color=0891b2&style=flat" alt="profile views"/>
-</a>
-<a href="https://github.com/NitinRwt?tab=followers">
-  <img src="https://img.shields.io/github/followers/NitinRwt?label=Followers&style=flat&color=0891b2" alt="followers"/>
-</a>
-<a href="mailto:nitinrawat2066@gmail.com">
-  <img src="https://img.shields.io/badge/Email-EA4335?style=flat&logo=gmail&logoColor=white" alt="email"/>
-</a>
-<a href="https://www.linkedin.com/nitinrawat2066">
-  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="linkedin"/>
-</a>
-
-<br/>
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=0891B2&center=true&vCenter=true&width=650&lines=Building+production+AI%2FML+systems;Computer+Vision+%C2%B7+OCR+%C2%B7+Model+Optimization;Dataset+%E2%86%92+Model+%E2%86%92+Pipeline+%E2%86%92+Deployment;Industrial+Automation+%2B+Applied+AI" alt="typing-svg"/>
-
-</div>
+<p align="center">
+  <a href="https://github.com/nitinrawatisMLeng"><img src="https://img.shields.io/badge/GitHub-nitinrawatisMLeng-0d1117?style=for-the-badge&logo=github&logoColor=white&labelColor=1f1b3a" alt="GitHub" /></a>
+  <img src="https://img.shields.io/badge/Focus-Industrial%20Technology-22d3ee?style=for-the-badge&labelColor=0b1a2a" alt="Focus" />
+  <img src="https://img.shields.io/badge/Building-Smart%20Solutions-a78bfa?style=for-the-badge&labelColor=1a1033" alt="Building" />
+  <img src="https://komarev.com/ghpvc/?username=nitinrawatisMLeng&style=for-the-badge&color=f472b6&label=PROFILE+VIEWS" alt="Profile views" />
+</p>
 
 <br/>
 
-## 🚀 About Me
+<!-- ═══════════════════════  01 · PROJECTS  ═══════════════════════ -->
+<img src="./assets/h-projects.svg" width="100%" alt="01 · Featured Projects" />
 
-```yaml
-role: SWE-1 
-domain: Industrial Automation & Manufacturing AI
-exploring: LLMs · RAG · LangChain · LangGraph · AI Agents
-mission: Ship AI that works in production — not just in notebooks
-```
-
-- 🔭 Currently building **industrial computer-vision inference pipelines** — detection → crop → OCR → classification → deployment
-- ⚡ Deep interest in **model optimization** (OpenVINO, quantization) and low-latency inference
-- 🐳 Comfortable owning the **full lifecycle**: data → training → containerized deployment
-- 🌱 Actively growing into **LLM/RAG application development** and agentic systems
-
-<br/>
-
-## 🛠️ Tech Stack
-
-<div align="center">
-
-**AI / Machine Learning**
-<br/>
-<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
-<img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white"/>
-<img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white"/>
-<img src="https://img.shields.io/badge/Keras-D00000?style=for-the-badge&logo=keras&logoColor=white"/>
-<img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white"/>
-
-**Computer Vision**
-<br/>
-<img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white"/>
-<img src="https://img.shields.io/badge/YOLO-111F68?style=for-the-badge&logo=yolo&logoColor=white"/>
-<img src="https://img.shields.io/badge/OCR-4B8BBE?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/OpenVINO-00c7fd?style=for-the-badge&logo=intel&logoColor=white"/>
-
-**Generative AI**
-<br/>
-<img src="https://img.shields.io/badge/LLMs-412991?style=for-the-badge&logo=openai&logoColor=white"/>
-<img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white"/>
-<img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black"/>
-
-**Backend & Deployment**
-<br/>
-<img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white"/>
-<img src="https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white"/>
-<img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white"/>
-<img src="https://img.shields.io/badge/REST%20APIs-025E8C?style=for-the-badge"/>
-
-**Databases**
-<br/>
-<img src="https://img.shields.io/badge/SQL%20Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white"/>
-<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white"/>
-<img src="https://img.shields.io/badge/Vector%20DBs-6E56CF?style=for-the-badge"/>
-
-**Development**
-<br/>
-<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-<img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black"/>
-<img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white"/>
-<img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white"/>
-
-</div>
-
-<br/>
-
-## 🔥 Featured Projects
-
-<table width="100%">
-<tr>
-<td width="50%" valign="top">
-
-### 🏭 Industrial Meter Reading System
-**Computer Vision · YOLO · OCR · CNN · OpenVINO · Docker**
-
-End-to-end AI system for reading analog & digital industrial meters in production environments.
-
-- YOLO-based meter & region detection + YOLO-OBB for oriented localization
-- Custom CNN/LeNet digit classifier
-- Multi-stage pipeline: detect → crop → OCR → classify
-- OpenVINO-optimized inference, Dockerized deployment
-
-**📈 98% real-world accuracy · ~50% latency reduction**
-
-</td>
-<td width="50%" valign="top">
-
-### 🔬 Industrial Spinneret Inspection System
-**CV · PLC/Modbus · React · D3.js · SQL Server · Python/C#**
-
-Inspection platform covering 72 regions of a spinneret with automated defect detection.
-
-- PLC/Modbus communication with production hardware
-- Real-time dashboard (React + D3.js) over SQL Server
-- WinForms + WebView2 hybrid front end
-- Automated inspection-image archiving
-
-```
-Machine → PLC → Modbus → Inspection Engine
-   → CV/OCR → SQL Server → Dashboard
-```
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 🚗 Automatic License Plate Detection & OCR
-**YOLO · OpenCV · OCR · Python**
-
-Full pipeline for detecting vehicle plates and extracting plate numbers from real-world images.
-
-- YOLO-based plate detection + preprocessing
-- OCR text extraction
-- End-to-end detect → recognize flow
-
-</td>
-<td width="50%" valign="top">
-
-### 💬 Social Media Sentiment Analysis
-**NLP · Hugging Face · Django · Python**
-
-API-driven sentiment classifier for social media text using modern NLP models.
-
-- Hugging Face transformer models
-- Django backend with REST inference API
-- Clean classification pipeline
-
-</td>
-</tr>
+<table>
+  <tr>
+    <td width="50%"><a href="https://github.com/nitinrawatisMLeng/kairo"><img src="./assets/card-kairo.svg" width="100%" alt="Kairo — Windows notch experience (Rust)" /></a></td>
+    <td width="50%"><a href="https://github.com/nitinrawatisMLeng/FaplBackend"><img src="./assets/card-faplbackend.svg" width="100%" alt="FaplBackend (C#)" /></a></td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/nitinrawatisMLeng/Glue-Detection"><img src="./assets/card-glue-detection.svg" width="100%" alt="Glue Detection (Python)" /></a></td>
+    <td><a href="https://github.com/nitinrawatisMLeng/Face-Recognition-for-flutter"><img src="./assets/card-face-recognition.svg" width="100%" alt="Face Recognition for Flutter (Dart)" /></a></td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/nitinrawatisMLeng/Traceability_simulator"><img src="./assets/card-traceability-sim.svg" width="100%" alt="Traceability Simulator (Python)" /></a></td>
+    <td><a href="https://github.com/nitinrawatisMLeng/WebApp-UML-KKD"><img src="./assets/card-webapp-uml-kkd.svg" width="100%" alt="WebApp UML KKD (TypeScript)" /></a></td>
+  </tr>
 </table>
 
+<details>
+<summary><b>✨ Show 8 more projects</b></summary>
 <br/>
-
-## 🧠 Focus Areas
-
-<table width="100%">
-<tr>
-<td valign="top" width="33%">
-
-**Computer Vision**
-- Object Detection
-- OCR
-- Image Classification
-- Industrial Inspection
-- Video Analytics
-
-</td>
-<td valign="top" width="33%">
-
-**Generative AI**
-- LLMs & RAG
-- Agents
-- LangChain / LangGraph
-- Prompt Engineering
-
-</td>
-<td valign="top" width="33%">
-
-**ML Engineering**
-- Model Optimization
-- Inference & Serving
-- FastAPI / Docker
-- Production Deployment
-
-</td>
-</tr>
+<table>
+  <tr>
+    <td width="50%"><a href="https://github.com/nitinrawatisMLeng/UnoMinda.API"><img src="./assets/card-unominda-api.svg" width="100%" alt="UnoMinda API (C#)" /></a></td>
+    <td width="50%"><a href="https://github.com/nitinrawatisMLeng/FAPL_License"><img src="./assets/card-fapl-license.svg" width="100%" alt="FAPL License (C#)" /></a></td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/nitinrawatisMLeng/OnsokkiNoiseCaptureDemo"><img src="./assets/card-onsokki-noise.svg" width="100%" alt="Onosokki Noise Capture Demo (C#)" /></a></td>
+    <td><a href="https://github.com/nitinrawatisMLeng/ConsoleApp1"><img src="./assets/card-onsokki-console.svg" width="100%" alt="Onosokki Console App (C#)" /></a></td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/nitinrawatisMLeng/WI_LLM_and_script"><img src="./assets/card-wi-llm.svg" width="100%" alt="WI LLM and Script (HTML)" /></a></td>
+    <td><a href="https://github.com/nitinrawatisMLeng/React-Donut-Chart"><img src="./assets/card-react-donut.svg" width="100%" alt="React Donut Chart (React)" /></a></td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/nitinrawatisMLeng/faplapp"><img src="./assets/card-faplapp.svg" width="100%" alt="FaplApp" /></a></td>
+    <td><a href="https://github.com/nitinrawatisMLeng/test"><img src="./assets/card-test.svg" width="100%" alt="Test — experimental workspace (Python)" /></a></td>
+  </tr>
 </table>
+</details>
 
 <br/>
 
-## 🎯 Currently Learning
+<!-- ═══════════════════════  02 · STACK  ═══════════════════════ -->
+<img src="./assets/h-stack.svg" width="100%" alt="02 · Technology Toolkit" />
 
-<div align="center">
+<p align="center">
+  <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=cs,dotnet,python,rust,dart,flutter,ts,react,html,css&perline=10&theme=dark" alt="Languages & frameworks" /></a>
+  <br/>
+  <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=opencv,pytorch,sklearn,azure,docker,git,github,vscode,visualstudio,windows&perline=10&theme=dark" alt="Tools & platforms" /></a>
+</p>
 
-<img src="https://img.shields.io/badge/Advanced%20Computer%20Vision-0891b2?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/LLM%20App%20Development-0891b2?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/RAG-0891b2?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/AI%20Agents-0891b2?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/MLOps-0891b2?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/System%20Design%20for%20AI-0891b2?style=for-the-badge"/>
-
-</div>
+<p align="center">
+  <img src="https://img.shields.io/badge/PLC%20%2F%20HMI-integration-22d3ee?style=flat-square&labelColor=0b1a2a" />
+  <img src="https://img.shields.io/badge/SCADA-tooling-a78bfa?style=flat-square&labelColor=1a1033" />
+  <img src="https://img.shields.io/badge/FFT%20%26%20Noise-analysis-f472b6?style=flat-square&labelColor=2a0b1f" />
+  <img src="https://img.shields.io/badge/WinForms-desktop-34d399?style=flat-square&labelColor=0b2a1f" />
+  <img src="https://img.shields.io/badge/SQL%20Server-backends-f59e0b?style=flat-square&labelColor=2a1d0b" />
+  <img src="https://img.shields.io/badge/AI--assisted-workflows-60a5fa?style=flat-square&labelColor=0b1a2a" />
+</p>
 
 <br/>
 
-<div align="center">
+<!-- ═══════════════════════  03 · WHAT I BUILD  ═══════════════════════ -->
+<img src="./assets/h-build.svg" width="100%" alt="03 · What I Build" />
 
-### 💡 Building AI systems that don't just work in notebooks — they work in the real world.
+<p align="center">
+  <img src="./assets/build.svg" width="100%" alt="Industrial automation · Desktop & console apps · Backend APIs · AI-assisted apps · Computer vision · Modern web" />
+</p>
 
-⭐ Feel free to explore my repositories — and reach out if you're working on something interesting in CV or applied AI.
+<br/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0891c2,100:0f172a&height=100&section=footer" width="100%"/>
+<!-- ═══════════════════════  04 · STATS  ═══════════════════════ -->
+<img src="./assets/h-stats.svg" width="100%" alt="04 · GitHub Statistics" />
 
-</div>
+<p align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=nitinrawatisMLeng&show_icons=true&hide_border=true&bg_color=0d1117&title_color=a78bfa&icon_color=22d3ee&text_color=cbd5e1&ring_color=f472b6&border_radius=18" alt="GitHub stats" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nitinrawatisMLeng&layout=compact&hide_border=true&bg_color=0d1117&title_color=a78bfa&text_color=cbd5e1&border_radius=18" alt="Top languages" />
+</p>
+<p align="center">
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=nitinrawatisMLeng&bg_color=0d1117&color=cbd5e1&line=a78bfa&point=22d3ee&area=true&area_color=8b5cf6&hide_border=true&radius=18" alt="Contribution activity graph" />
+</p>
+
+<br/>
+
+<!-- ═══════════════════════  05 · CONNECT  ═══════════════════════ -->
+<img src="./assets/h-connect.svg" width="100%" alt="05 · Let's Connect" />
+
+<p align="center">
+  I enjoy building software where <b>engineering</b>, <b>automation</b>, <b>data</b> and <b>AI</b> meet.
+</p>
+
+<p align="center">
+  <a href="https://github.com/nitinrawatisMLeng?tab=repositories"><img src="https://img.shields.io/badge/Explore-Repositories-a78bfa?style=for-the-badge&logo=github&logoColor=white&labelColor=1a1033" alt="Explore repositories" /></a>
+  <a href="https://github.com/nitinrawatisMLeng?tab=repositories"><img src="https://img.shields.io/badge/Open-an%20Issue-22d3ee?style=for-the-badge&logo=gitbook&logoColor=white&labelColor=0b1a2a" alt="Open an issue" /></a>
+  <a href="https://github.com/nitinrawatisMLeng"><img src="https://img.shields.io/badge/Collaborate-C%23%20%C2%B7%20Python%20%C2%B7%20Rust%20%C2%B7%20Flutter-f472b6?style=for-the-badge&labelColor=2a0b1f" alt="Collaborate" /></a>
+</p>
+
+<br/>
+
+<p align="center">
+  <img src="./assets/footer.svg" width="100%" alt="Turning complex industrial problems into simple, useful software." />
+</p>
