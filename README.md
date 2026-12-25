@@ -1,9 +1,4 @@
 <!-- ═══════════════════════════  HERO  ═══════════════════════════ -->
-<p align="center">
-  <a href="https://github.com/nitinrawatisMLeng">
-    <img src="./assets/Shush Gesture Office Animation.gif" width="200" alt="Nitin Rawat" />
-  </a>
-</p>
 
 <p align="center">
   <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&duration=2800&pause=900&color=FA2D48&center=true&vCenter=true&width=380&lines=I+build+practical+software;for+real-world+factories.;From+shop+floor+to+cloud." alt="Typing intro" /></a>
