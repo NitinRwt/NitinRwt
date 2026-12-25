@@ -1,23 +1,21 @@
 <!-- ═══════════════════════════  HERO  ═══════════════════════════ -->
-<table width="100%">
-<tr>
-<td width="300" align="center" valign="middle">
-  <br/>
+<p align="center">
   <a href="https://github.com/nitinrawatisMLeng">
-    <img src="./assets/Shush Gesture Office Animation.gif" width="260" alt="Nitin Rawat" />
+    <img src="./assets/Shush Gesture Office Animation.gif" width="200" alt="Nitin Rawat" />
   </a>
-  <br/><br/>
-  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=14&duration=2800&pause=900&color=FA2D48&center=true&vCenter=true&width=260&lines=I+build+practical+software;for+real-world+factories.;From+shop+floor+to+cloud." alt="Typing intro" /></a>
-  <br/><br/>
+</p>
+
+<p align="center">
+  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&duration=2800&pause=900&color=FA2D48&center=true&vCenter=true&width=380&lines=I+build+practical+software;for+real-world+factories.;From+shop+floor+to+cloud." alt="Typing intro" /></a>
+</p>
+
+<a href="https://github.com/nitinrawatisMLeng">
+  <img src="./assets/hero.svg" width="100%" alt="Nitin Rawat — Software Engineer · Industrial Automation · Full-Stack · AI / Computer Vision" />
+</a>
+
+<p align="center">
   <img src="https://komarev.com/ghpvc/?username=nitinrawatisMLeng&style=flat-square&color=FA2D48&label=VIEWS" alt="Profile views" />
-</td>
-<td valign="middle">
-  <a href="https://github.com/nitinrawatisMLeng">
-    <img src="./assets/hero-card.svg" width="100%" alt="Nitin Rawat — Software Engineer · Industrial Automation · Full-Stack · AI / Computer Vision" />
-  </a>
-</td>
-</tr>
-</table>
+</p>
 
 <p align="center">
   <a href="https://github.com/nitinrawatisMLeng"><img src="https://img.shields.io/badge/GitHub-nitinrawatisMLeng-121212?style=for-the-badge&logo=github&logoColor=white&labelColor=1C1C1E" alt="GitHub" /></a>

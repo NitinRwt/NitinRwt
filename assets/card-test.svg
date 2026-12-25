@@ -1,67 +1,24 @@
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="440" height="170" viewBox="0 0 440 170" role="img" aria-label="Test Lab — Experimental workspace and prototype repository."><title>Test Lab — Experimental workspace and prototype repository.</title><defs>
-  <linearGradient id="bgDc13" x1="0" y1="0" x2="1" y2="1">
-    <stop offset="0" stop-color="#0A0A0A"/><stop offset=".55" stop-color="#161616"/><stop offset="1" stop-color="#121212"/>
-  </linearGradient>
-  <linearGradient id="bgLc13" x1="0" y1="0" x2="1" y2="1">
-    <stop offset="0" stop-color="#F8F8FA"/><stop offset=".55" stop-color="#F5F5F7"/><stop offset="1" stop-color="#F2F2F7"/>
-  </linearGradient>
-  <filter id="liqc13" x="-30%" y="-30%" width="160%" height="160%">
-    <feTurbulence type="fractalNoise" baseFrequency="0.008" numOctaves="2" seed="7" result="n">
-      <animate attributeName="baseFrequency" dur="18s" values="0.008;0.014;0.008" repeatCount="indefinite"/>
-    </feTurbulence>
-    <feDisplacementMap in="SourceGraphic" in2="n" scale="70" xChannelSelector="R" yChannelSelector="G"/>
-    <feGaussianBlur stdDeviation="24"/>
-  </filter>
-  <filter id="frostc13" x="-20%" y="-20%" width="140%" height="140%">
-    <feGaussianBlur stdDeviation="46"/>
-    <feColorMatrix type="saturate" values="2.0"/>
-  </filter>
-  <linearGradient id="rimc13" x1="0" y1="0" x2="1" y2="1">
-    <stop offset="0" stop-color="#fff" stop-opacity=".75"/>
-    <stop offset=".35" stop-color="#fff" stop-opacity=".12"/>
-    <stop offset=".7" stop-color="#fff" stop-opacity=".05"/>
-    <stop offset="1" stop-color="#fff" stop-opacity=".45"/>
-  </linearGradient>
-  <linearGradient id="sheenc13" x1="0" y1="0" x2="1" y2="0">
-    <stop offset="0" stop-color="#fff" stop-opacity="0"/>
-    <stop offset=".5" stop-color="#fff" stop-opacity=".22"/>
-    <stop offset="1" stop-color="#fff" stop-opacity="0"/>
-  </linearGradient>
-  <linearGradient id="specc13" x1="0" y1="0" x2="0" y2="1">
-    <stop offset="0" stop-color="#fff" stop-opacity=".28"/>
-    <stop offset="1" stop-color="#fff" stop-opacity="0"/>
-  </linearGradient></defs>
-  <style>
-    .bg{fill:url(#bgDc13)} .t1{fill:#f8fafc} .t2{fill:#cbd5e1} .t3{fill:#b6c2d9}
-    .glass{fill:#171717;fill-opacity:.18} .chip{fill:#ffffff;fill-opacity:.09} .blob{opacity:.85}
-    .chipt{fill:#e2e8f0}
-    @media (prefers-color-scheme: light){
-      .bg{fill:url(#bgLc13)} .t1{fill:#0f172a} .t2{fill:#334155} .t3{fill:#64748b}
-      .glass{fill:#ffffff;fill-opacity:.40} .chip{fill:#ffffff;fill-opacity:.6} .blob{opacity:.55}
-      .chipt{fill:#1e293b}
-    }
-    text{font-family:'Segoe UI', -apple-system, BlinkMacSystemFont, 'SF Pro Display', Inter, Helvetica, Arial, sans-serif}
-    .mono{font-family:'JetBrains Mono', 'Cascadia Code', Consolas, 'SF Mono', Menlo, monospace}
-    @keyframes bob{0%,100%{transform:translate(0,0)}50%{transform:translate(3px,-3px)}} .arr{animation:bob 2.4s ease-in-out infinite}
-  </style>
-  <rect width="440" height="170" rx="24" class="bg"/>
-  <clipPath id="oc13"><rect width="440" height="170" rx="24"/></clipPath>
-  <g clip-path="url(#oc13)"><g filter="url(#liqc13)"><g id="blobsc13"><circle cx="79" cy="59" r="57" fill="#f472b6" class="blob"><animate attributeName="cx" dur="13s" repeatCount="indefinite" values="79;132;48;79" calcMode="spline" keySplines=".45 0 .55 1;.45 0 .55 1;.45 0 .55 1"/><animate attributeName="cy" dur="15s" repeatCount="indefinite" values="59;29;90;59" calcMode="spline" keySplines=".45 0 .55 1;.45 0 .55 1;.45 0 .55 1"/><animate attributeName="r" dur="11s" repeatCount="indefinite" values="57;67;51;57"/></circle><circle cx="242" cy="119" r="46" fill="#8b5cf6" class="blob"><animate attributeName="cx" dur="16s" repeatCount="indefinite" values="242;295;210;242" calcMode="spline" keySplines=".45 0 .55 1;.45 0 .55 1;.45 0 .55 1"/><animate attributeName="cy" dur="18s" repeatCount="indefinite" values="119;88;150;119" calcMode="spline" keySplines=".45 0 .55 1;.45 0 .55 1;.45 0 .55 1"/><animate attributeName="r" dur="14s" repeatCount="indefinite" values="46;55;42;46"/></circle><circle cx="361" cy="51" r="57" fill="#f472b6" class="blob"><animate attributeName="cx" dur="19s" repeatCount="indefinite" values="361;414;329;361" calcMode="spline" keySplines=".45 0 .55 1;.45 0 .55 1;.45 0 .55 1"/><animate attributeName="cy" dur="21s" repeatCount="indefinite" values="51;20;82;51" calcMode="spline" keySplines=".45 0 .55 1;.45 0 .55 1;.45 0 .55 1"/><animate attributeName="r" dur="17s" repeatCount="indefinite" values="57;67;51;57"/></circle><circle cx="176" cy="26" r="46" fill="#8b5cf6" class="blob"><animate attributeName="cx" dur="22s" repeatCount="indefinite" values="176;229;144;176" calcMode="spline" keySplines=".45 0 .55 1;.45 0 .55 1;.45 0 .55 1"/><animate attributeName="cy" dur="24s" repeatCount="indefinite" values="26;-5;56;26" calcMode="spline" keySplines=".45 0 .55 1;.45 0 .55 1;.45 0 .55 1"/><animate attributeName="r" dur="20s" repeatCount="indefinite" values="46;55;42;46"/></circle></g></g></g>
-  
-  <clipPath id="pcc13"><rect x="10" y="10" width="420" height="150" rx="18"/></clipPath>
-  <g clip-path="url(#pcc13)">
-    <use href="#blobsc13" filter="url(#frostc13)" opacity=".9"/>
-    <rect x="10" y="10" width="420" height="150" class="glass"/>
-    <rect x="10" y="10" width="420" height="68" fill="url(#specc13)"/>
-    <rect x="-242" y="10" width="147" height="150" fill="url(#sheenc13)" transform="skewX(-18)">
-      <animate attributeName="x" dur="7s" repeatCount="indefinite" values="-242;598;598" keyTimes="0;.45;1"/>
-    </rect>
-  </g>
-  <rect x="10.75" y="10.75" width="418.5" height="148.5" rx="18" fill="none" stroke="url(#rimc13)" stroke-width="1.5"/>
-  <text x="30" y="56" font-size="21" font-weight="700" class="t1">Test Lab</text>
-  <g class="arr"><text x="406" y="54" text-anchor="end" font-size="20" class="t3">↗</text></g>
-  <text x="30" y="94" font-size="14.5" class="t2">Experimental workspace and prototype</text><text x="30" y="116" font-size="14.5" class="t2">repository.</text>
-  <circle cx="36" cy="140" r="6" fill="#3572A5"/>
-  <text x="50" y="145" font-size="13.5" font-weight="600" class="t2">Python</text>
-  <rect x="363" y="126" width="47" height="26" rx="13" class="chip"/>
-  <text x="386" y="144" text-anchor="middle" font-size="12.5" class="chipt mono">lab</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="160" viewBox="0 0 440 160" role="img" aria-label="Test Lab"><title>Test Lab</title><defs>
+  <linearGradient id="bgcd" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0C0C0C"/><stop offset="1" stop-color="#141414"/></linearGradient>
+  <linearGradient id="bgLcd" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F5F5F7"/><stop offset="1" stop-color="#FAFAFA"/></linearGradient>
+  <radialGradient id="gcd" cx=".8" cy=".2" r=".6"><stop offset="0" stop-color="#FA2D48" stop-opacity=".10"/><stop offset="1" stop-color="#FA2D48" stop-opacity="0"/></radialGradient>
+  <linearGradient id="rimcd" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".14"/><stop offset=".5" stop-color="#fff" stop-opacity=".04"/><stop offset="1" stop-color="#fff" stop-opacity=".10"/></linearGradient>
+</defs><style>
+  .bg{fill:url(#bgcd)} .frost{fill:#1C1C1E;fill-opacity:.50} .t1{fill:#f8fafc} .t2{fill:#a1a1aa} .t3{fill:#71717a} .chip{fill:#fff;fill-opacity:.06} .chipt{fill:#d4d4d8}
+  @media(prefers-color-scheme:light){.bg{fill:url(#bgLcd)} .frost{fill:#fff;fill-opacity:.60} .t1{fill:#18181b} .t2{fill:#3f3f46} .t3{fill:#52525b} .chip{fill:#000;fill-opacity:.04} .chipt{fill:#3f3f46}}
+  text{font-family:'SF Pro Display','Segoe UI',-apple-system,Inter,Helvetica,Arial,sans-serif}
+  .mono{font-family:'SF Mono','JetBrains Mono','Cascadia Code',Consolas,monospace}
+  @keyframes bob{0%,100%{transform:translate(0,0)}50%{transform:translate(2px,-2px)}} .arr{animation:bob 2.4s ease-in-out infinite}
+</style>
+<rect width="440" height="160" rx="20" class="bg"/>
+<clipPath id="ocd"><rect width="440" height="160" rx="20"/></clipPath>
+<g clip-path="url(#ocd)"><rect width="440" height="160" fill="url(#gcd)"/></g>
+<rect x="8" y="8" width="424" height="144" rx="16" class="frost"/>
+<rect x="8.5" y="8.5" width="423" height="143" rx="16" fill="none" stroke="url(#rimcd)" stroke-width="1"/>
+<text x="28" y="50" font-size="20" font-weight="700" class="t1">Test Lab</text>
+<g class="arr"><text x="410" y="48" text-anchor="end" font-size="18" class="t3">↗</text></g>
+<text x="28" y="88" font-size="13.5" class="t2">Experimental workspace and prototype</text><text x="28" y="108" font-size="13.5" class="t2">repository.</text>
+<circle cx="34" cy="135" r="5" fill="#3572A5"/>
+<text x="46" y="140" font-size="12.5" font-weight="600" class="t2">Python</text>
+<rect x="340" y="122" width="82" height="24" rx="12" class="chip"/>
+<text x="381" y="139" text-anchor="middle" font-size="11.5" class="chipt mono">lab</text></svg>
