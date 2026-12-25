@@ -1,9 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="440" height="170" viewBox="0 0 440 170" role="img" aria-label="FaplApp — Application platform in the FAPL ecosystem."><title>FaplApp — Application platform in the FAPL ecosystem.</title><defs>
   <linearGradient id="bgDc2" x1="0" y1="0" x2="1" y2="1">
-    <stop offset="0" stop-color="#070b1a"/><stop offset=".55" stop-color="#120c2e"/><stop offset="1" stop-color="#05121f"/>
+    <stop offset="0" stop-color="#0A0A0A"/><stop offset=".55" stop-color="#161616"/><stop offset="1" stop-color="#121212"/>
   </linearGradient>
   <linearGradient id="bgLc2" x1="0" y1="0" x2="1" y2="1">
-    <stop offset="0" stop-color="#eef2ff"/><stop offset=".55" stop-color="#fdf4ff"/><stop offset="1" stop-color="#ecfeff"/>
+    <stop offset="0" stop-color="#F8F8FA"/><stop offset=".55" stop-color="#F5F5F7"/><stop offset="1" stop-color="#F2F2F7"/>
   </linearGradient>
   <filter id="liqc2" x="-30%" y="-30%" width="160%" height="160%">
     <feTurbulence type="fractalNoise" baseFrequency="0.008" numOctaves="2" seed="7" result="n">
@@ -14,7 +14,7 @@
   </filter>
   <filter id="frostc2" x="-20%" y="-20%" width="140%" height="140%">
     <feGaussianBlur stdDeviation="46"/>
-    <feColorMatrix type="saturate" values="1.6"/>
+    <feColorMatrix type="saturate" values="2.0"/>
   </filter>
   <linearGradient id="rimc2" x1="0" y1="0" x2="1" y2="1">
     <stop offset="0" stop-color="#fff" stop-opacity=".75"/>
@@ -33,11 +33,11 @@
   </linearGradient></defs>
   <style>
     .bg{fill:url(#bgDc2)} .t1{fill:#f8fafc} .t2{fill:#cbd5e1} .t3{fill:#b6c2d9}
-    .glass{fill:#0a0f24;fill-opacity:.38} .chip{fill:#ffffff;fill-opacity:.09} .blob{opacity:.85}
+    .glass{fill:#171717;fill-opacity:.18} .chip{fill:#ffffff;fill-opacity:.09} .blob{opacity:.85}
     .chipt{fill:#e2e8f0}
     @media (prefers-color-scheme: light){
       .bg{fill:url(#bgLc2)} .t1{fill:#0f172a} .t2{fill:#334155} .t3{fill:#64748b}
-      .glass{fill:#ffffff;fill-opacity:.45} .chip{fill:#ffffff;fill-opacity:.6} .blob{opacity:.55}
+      .glass{fill:#ffffff;fill-opacity:.40} .chip{fill:#ffffff;fill-opacity:.6} .blob{opacity:.55}
       .chipt{fill:#1e293b}
     }
     text{font-family:'Segoe UI', -apple-system, BlinkMacSystemFont, 'SF Pro Display', Inter, Helvetica, Arial, sans-serif}
@@ -46,7 +46,7 @@
   </style>
   <rect width="440" height="170" rx="24" class="bg"/>
   <clipPath id="oc2"><rect width="440" height="170" rx="24"/></clipPath>
-  <g clip-path="url(#oc2)"><g filter="url(#liqc2)"><g id="blobsc2"><circle cx="79" cy="59" r="57" fill="#34d399" class="blob"><animate attributeName="cx" dur="12s" repeatCount="indefinite" values="79;132;48;79" calcMode="spline" keySplines=".45 0 .55 1;.45 0 .55 1;.45 0 .55 1"/><animate attributeName="cy" dur="14s" repeatCount="indefinite" values="59;29;90;59" calcMode="spline" keySplines=".45 0 .55 1;.45 0 .55 1;.45 0 .55 1"/><animate attributeName="r" dur="10s" repeatCount="indefinite" values="57;67;51;57"/></circle><circle cx="242" cy="119" r="46" fill="#22d3ee" class="blob"><animate attributeName="cx" dur="15s" repeatCount="indefinite" values="242;295;210;242" calcMode="spline" keySplines=".45 0 .55 1;.45 0 .55 1;.45 0 .55 1"/><animate attributeName="cy" dur="17s" repeatCount="indefinite" values="119;88;150;119" calcMode="spline" keySplines=".45 0 .55 1;.45 0 .55 1;.45 0 .55 1"/><animate attributeName="r" dur="13s" repeatCount="indefinite" values="46;55;42;46"/></circle><circle cx="361" cy="51" r="57" fill="#34d399" class="blob"><animate attributeName="cx" dur="18s" repeatCount="indefinite" values="361;414;329;361" calcMode="spline" keySplines=".45 0 .55 1;.45 0 .55 1;.45 0 .55 1"/><animate attributeName="cy" dur="20s" repeatCount="indefinite" values="51;20;82;51" calcMode="spline" keySplines=".45 0 .55 1;.45 0 .55 1;.45 0 .55 1"/><animate attributeName="r" dur="16s" repeatCount="indefinite" values="57;67;51;57"/></circle><circle cx="176" cy="26" r="46" fill="#22d3ee" class="blob"><animate attributeName="cx" dur="21s" repeatCount="indefinite" values="176;229;144;176" calcMode="spline" keySplines=".45 0 .55 1;.45 0 .55 1;.45 0 .55 1"/><animate attributeName="cy" dur="23s" repeatCount="indefinite" values="26;-5;56;26" calcMode="spline" keySplines=".45 0 .55 1;.45 0 .55 1;.45 0 .55 1"/><animate attributeName="r" dur="19s" repeatCount="indefinite" values="46;55;42;46"/></circle></g></g></g>
+  <g clip-path="url(#oc2)"><g filter="url(#liqc2)"><g id="blobsc2"><circle cx="79" cy="59" r="57" fill="#FA2D48" class="blob"><animate attributeName="cx" dur="12s" repeatCount="indefinite" values="79;132;48;79" calcMode="spline" keySplines=".45 0 .55 1;.45 0 .55 1;.45 0 .55 1"/><animate attributeName="cy" dur="14s" repeatCount="indefinite" values="59;29;90;59" calcMode="spline" keySplines=".45 0 .55 1;.45 0 .55 1;.45 0 .55 1"/><animate attributeName="r" dur="10s" repeatCount="indefinite" values="57;67;51;57"/></circle><circle cx="242" cy="119" r="46" fill="#FA2D48" class="blob"><animate attributeName="cx" dur="15s" repeatCount="indefinite" values="242;295;210;242" calcMode="spline" keySplines=".45 0 .55 1;.45 0 .55 1;.45 0 .55 1"/><animate attributeName="cy" dur="17s" repeatCount="indefinite" values="119;88;150;119" calcMode="spline" keySplines=".45 0 .55 1;.45 0 .55 1;.45 0 .55 1"/><animate attributeName="r" dur="13s" repeatCount="indefinite" values="46;55;42;46"/></circle><circle cx="361" cy="51" r="57" fill="#FA2D48" class="blob"><animate attributeName="cx" dur="18s" repeatCount="indefinite" values="361;414;329;361" calcMode="spline" keySplines=".45 0 .55 1;.45 0 .55 1;.45 0 .55 1"/><animate attributeName="cy" dur="20s" repeatCount="indefinite" values="51;20;82;51" calcMode="spline" keySplines=".45 0 .55 1;.45 0 .55 1;.45 0 .55 1"/><animate attributeName="r" dur="16s" repeatCount="indefinite" values="57;67;51;57"/></circle><circle cx="176" cy="26" r="46" fill="#FA2D48" class="blob"><animate attributeName="cx" dur="21s" repeatCount="indefinite" values="176;229;144;176" calcMode="spline" keySplines=".45 0 .55 1;.45 0 .55 1;.45 0 .55 1"/><animate attributeName="cy" dur="23s" repeatCount="indefinite" values="26;-5;56;26" calcMode="spline" keySplines=".45 0 .55 1;.45 0 .55 1;.45 0 .55 1"/><animate attributeName="r" dur="19s" repeatCount="indefinite" values="46;55;42;46"/></circle></g></g></g>
   
   <clipPath id="pcc2"><rect x="10" y="10" width="420" height="150" rx="18"/></clipPath>
   <g clip-path="url(#pcc2)">

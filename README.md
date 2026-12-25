@@ -6,14 +6,14 @@
 </p>
 
 <p align="center">
-  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=2800&pause=900&color=A78BFA&center=true&vCenter=true&width=720&lines=I+build+practical+software+for+real-world+factories.;Desktop+%E2%80%A2+Web+%E2%80%A2+Mobile+%E2%80%A2+Backend+%E2%80%A2+PLC+%E2%80%A2+Machine+Vision;Reliable+systems+from+the+shop+floor+to+the+cloud." alt="Typing intro" /></a>
+  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=2800&pause=900&color=FA2D48&center=true&vCenter=true&width=720&lines=I+build+practical+software+for+real-world+factories.;Desktop+%E2%80%A2+Web+%E2%80%A2+Mobile+%E2%80%A2+Backend+%E2%80%A2+PLC+%E2%80%A2+Machine+Vision;Reliable+systems+from+the+shop+floor+to+the+cloud." alt="Typing intro" /></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/nitinrawatisMLeng"><img src="https://img.shields.io/badge/GitHub-nitinrawatisMLeng-0d1117?style=for-the-badge&logo=github&logoColor=white&labelColor=1f1b3a" alt="GitHub" /></a>
-  <img src="https://img.shields.io/badge/Focus-Industrial%20Technology-22d3ee?style=for-the-badge&labelColor=0b1a2a" alt="Focus" />
-  <img src="https://img.shields.io/badge/Building-Smart%20Solutions-a78bfa?style=for-the-badge&labelColor=1a1033" alt="Building" />
-  <img src="https://komarev.com/ghpvc/?username=nitinrawatisMLeng&style=for-the-badge&color=f472b6&label=PROFILE+VIEWS" alt="Profile views" />
+  <a href="https://github.com/nitinrawatisMLeng"><img src="https://img.shields.io/badge/GitHub-nitinrawatisMLeng-121212?style=for-the-badge&logo=github&logoColor=white&labelColor=1C1C1E" alt="GitHub" /></a>
+  <img src="https://img.shields.io/badge/Focus-Industrial%20Technology-FA2D48?style=for-the-badge&labelColor=1A1A1A" alt="Focus" />
+  <img src="https://img.shields.io/badge/Building-Smart%20Solutions-8b5cf6?style=for-the-badge&labelColor=1C1C1E" alt="Building" />
+  <img src="https://komarev.com/ghpvc/?username=nitinrawatisMLeng&style=for-the-badge&color=FA2D48&label=PROFILE+VIEWS" alt="Profile views" />
 </p>
 
 <br/>
@@ -71,12 +71,12 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/PLC%20%2F%20HMI-integration-22d3ee?style=flat-square&labelColor=0b1a2a" />
-  <img src="https://img.shields.io/badge/SCADA-tooling-a78bfa?style=flat-square&labelColor=1a1033" />
-  <img src="https://img.shields.io/badge/FFT%20%26%20Noise-analysis-f472b6?style=flat-square&labelColor=2a0b1f" />
-  <img src="https://img.shields.io/badge/WinForms-desktop-34d399?style=flat-square&labelColor=0b2a1f" />
-  <img src="https://img.shields.io/badge/SQL%20Server-backends-f59e0b?style=flat-square&labelColor=2a1d0b" />
-  <img src="https://img.shields.io/badge/AI--assisted-workflows-60a5fa?style=flat-square&labelColor=0b1a2a" />
+  <img src="https://img.shields.io/badge/PLC%20%2F%20HMI-integration-FA2D48?style=flat-square&labelColor=1A1A1A" />
+  <img src="https://img.shields.io/badge/SCADA-tooling-8b5cf6?style=flat-square&labelColor=1C1C1E" />
+  <img src="https://img.shields.io/badge/FFT%20%26%20Noise-analysis-f472b6?style=flat-square&labelColor=2C2C2E" />
+  <img src="https://img.shields.io/badge/WinForms-desktop-FA2D48?style=flat-square&labelColor=1C1C1E" />
+  <img src="https://img.shields.io/badge/SQL%20Server-backends-FF6B6B?style=flat-square&labelColor=2C2C2E" />
+  <img src="https://img.shields.io/badge/AI--assisted-workflows-8b5cf6?style=flat-square&labelColor=1A1A1A" />
 </p>
 
 <br/>
@@ -94,11 +94,11 @@
 <img src="./assets/h-stats.svg" width="100%" alt="04 · GitHub Statistics" />
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=nitinrawatisMLeng&show_icons=true&hide_border=true&bg_color=0d1117&title_color=a78bfa&icon_color=22d3ee&text_color=cbd5e1&ring_color=f472b6&border_radius=18" alt="GitHub stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nitinrawatisMLeng&layout=compact&hide_border=true&bg_color=0d1117&title_color=a78bfa&text_color=cbd5e1&border_radius=18" alt="Top languages" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=nitinrawatisMLeng&show_icons=true&hide_border=true&bg_color=121212&title_color=FA2D48&icon_color=8b5cf6&text_color=cbd5e1&ring_color=FA2D48&border_radius=18" alt="GitHub stats" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nitinrawatisMLeng&layout=compact&hide_border=true&bg_color=121212&title_color=FA2D48&text_color=cbd5e1&border_radius=18" alt="Top languages" />
 </p>
 <p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=nitinrawatisMLeng&bg_color=0d1117&color=cbd5e1&line=a78bfa&point=22d3ee&area=true&area_color=8b5cf6&hide_border=true&radius=18" alt="Contribution activity graph" />
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=nitinrawatisMLeng&bg_color=121212&color=cbd5e1&line=FA2D48&point=FF6B6B&area=true&area_color=FA2D48&hide_border=true&radius=18" alt="Contribution activity graph" />
 </p>
 
 <br/>
@@ -111,9 +111,9 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/nitinrawatisMLeng?tab=repositories"><img src="https://img.shields.io/badge/Explore-Repositories-a78bfa?style=for-the-badge&logo=github&logoColor=white&labelColor=1a1033" alt="Explore repositories" /></a>
-  <a href="https://github.com/nitinrawatisMLeng?tab=repositories"><img src="https://img.shields.io/badge/Open-an%20Issue-22d3ee?style=for-the-badge&logo=gitbook&logoColor=white&labelColor=0b1a2a" alt="Open an issue" /></a>
-  <a href="https://github.com/nitinrawatisMLeng"><img src="https://img.shields.io/badge/Collaborate-C%23%20%C2%B7%20Python%20%C2%B7%20Rust%20%C2%B7%20Flutter-f472b6?style=for-the-badge&labelColor=2a0b1f" alt="Collaborate" /></a>
+  <a href="https://github.com/nitinrawatisMLeng?tab=repositories"><img src="https://img.shields.io/badge/Explore-Repositories-FA2D48?style=for-the-badge&logo=github&logoColor=white&labelColor=1C1C1E" alt="Explore repositories" /></a>
+  <a href="https://github.com/nitinrawatisMLeng?tab=repositories"><img src="https://img.shields.io/badge/Open-an%20Issue-FA2D48?style=for-the-badge&logo=gitbook&logoColor=white&labelColor=1A1A1A" alt="Open an issue" /></a>
+  <a href="https://github.com/nitinrawatisMLeng"><img src="https://img.shields.io/badge/Collaborate-C%23%20%C2%B7%20Python%20%C2%B7%20Rust%20%C2%B7%20Flutter-f472b6?style=for-the-badge&labelColor=2C2C2E" alt="Collaborate" /></a>
 </p>
 
 <br/>
