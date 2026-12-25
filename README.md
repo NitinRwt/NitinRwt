@@ -1,19 +1,28 @@
 <!-- ═══════════════════════════  HERO  ═══════════════════════════ -->
-<p align="center">
+<table width="100%">
+<tr>
+<td width="300" align="center" valign="middle">
+  <br/>
   <a href="https://github.com/nitinrawatisMLeng">
-    <img src="./assets/hero.svg" width="100%" alt="Nitin Rawat — Software Engineer · Industrial Automation · Full-Stack · AI / Computer Vision" />
+    <img src="./assets/Shush Gesture Office Animation.gif" width="260" alt="Nitin Rawat" />
   </a>
-</p>
-
-<p align="center">
-  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=2800&pause=900&color=FA2D48&center=true&vCenter=true&width=720&lines=I+build+practical+software+for+real-world+factories.;Desktop+%E2%80%A2+Web+%E2%80%A2+Mobile+%E2%80%A2+Backend+%E2%80%A2+PLC+%E2%80%A2+Machine+Vision;Reliable+systems+from+the+shop+floor+to+the+cloud." alt="Typing intro" /></a>
-</p>
+  <br/><br/>
+  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=14&duration=2800&pause=900&color=FA2D48&center=true&vCenter=true&width=260&lines=I+build+practical+software;for+real-world+factories.;From+shop+floor+to+cloud." alt="Typing intro" /></a>
+  <br/><br/>
+  <img src="https://komarev.com/ghpvc/?username=nitinrawatisMLeng&style=flat-square&color=FA2D48&label=VIEWS" alt="Profile views" />
+</td>
+<td valign="middle">
+  <a href="https://github.com/nitinrawatisMLeng">
+    <img src="./assets/hero-card.svg" width="100%" alt="Nitin Rawat — Software Engineer · Industrial Automation · Full-Stack · AI / Computer Vision" />
+  </a>
+</td>
+</tr>
+</table>
 
 <p align="center">
   <a href="https://github.com/nitinrawatisMLeng"><img src="https://img.shields.io/badge/GitHub-nitinrawatisMLeng-121212?style=for-the-badge&logo=github&logoColor=white&labelColor=1C1C1E" alt="GitHub" /></a>
   <img src="https://img.shields.io/badge/Focus-Industrial%20Technology-FA2D48?style=for-the-badge&labelColor=1A1A1A" alt="Focus" />
   <img src="https://img.shields.io/badge/Building-Smart%20Solutions-8b5cf6?style=for-the-badge&labelColor=1C1C1E" alt="Building" />
-  <img src="https://komarev.com/ghpvc/?username=nitinrawatisMLeng&style=for-the-badge&color=FA2D48&label=PROFILE+VIEWS" alt="Profile views" />
 </p>
 
 <br/>
@@ -96,6 +105,9 @@
 <p align="center">
   <img height="170" src="https://github-readme-stats.vercel.app/api?username=nitinrawatisMLeng&show_icons=true&hide_border=true&bg_color=121212&title_color=FA2D48&icon_color=8b5cf6&text_color=cbd5e1&ring_color=FA2D48&border_radius=18" alt="GitHub stats" />
   <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nitinrawatisMLeng&layout=compact&hide_border=true&bg_color=121212&title_color=FA2D48&text_color=cbd5e1&border_radius=18" alt="Top languages" />
+</p>
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=nitinrawatisMLeng&theme=transparent&hide_border=true&background=121212&ring=FA2D48&fire=FA2D48&currStreakLabel=FA2D48&sideLabels=8b5cf6&dates=cbd5e1&currStreakNum=f8fafc&sideNums=f8fafc&border_radius=18" alt="GitHub streak stats" />
 </p>
 <p align="center">
   <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=nitinrawatisMLeng&bg_color=121212&color=cbd5e1&line=FA2D48&point=FF6B6B&area=true&area_color=FA2D48&hide_border=true&radius=18" alt="Contribution activity graph" />
